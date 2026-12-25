@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Portfolio Content Editor | Ravi Teja</title><meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="editor.css"><script src="content.js" defer></script><script src="content-model.js" defer></script><script src="editor.js" defer></script></head>
+<body class="editor-shell">
+<a class="skip-link" href="#edit-main">Skip to editor</a>
+<header class="editor-header"><div class="editor-header-inner"><a href="index.html" class="identity"><span class="monogram">RT</span><span>Portfolio editor<small>Content workspace</small></span></a><div class="editor-actions"><a class="button secondary" href="index.html">View portfolio ↗</a><button class="button primary" id="export" type="button">Download content.js</button></div></div></header>
+<main id="edit-main" class="editor-layout"><aside class="editor-sidebar"><p class="editor-side-label">Manage content</p><nav id="editor-nav" aria-label="Content categories"></nav><div class="editor-sidebar-note"><strong>Publish in 3 steps</strong><ol><li>Edit the details here.</li><li>Download content.js.</li><li>Replace content.js in GitHub and commit.</li></ol><a href="https://github.com/Raviteja-IISc/Raviteja-IISc.github.io" target="_blank" rel="noopener noreferrer">Open GitHub repository ↗</a></div></aside>
+<section class="editor-main" aria-label="Content editor">
+ <div class="editor-intro"><span class="eyebrow">Offline content manager</span><h1 id="section-title">Courses</h1><p id="section-description">Edit titles, descriptions, links and publication status. No HTML changes needed.</p></div>
+ <div class="editor-toolbar">
+  <button class="button secondary" id="add-item" type="button">+ Add entry</button>
+  <button class="button secondary" id="save-draft" type="button">Save browser draft</button>
+  <button class="button secondary" id="restore-draft" type="button">Restore draft</button>
+  <label class="button secondary import-label" for="import-file">Import existing content.js</label><input type="file" class="visually-hidden" id="import-file" accept=".js,.json,application/javascript,application/json,text/javascript">
+ </div>
+ <div id="editor-status" class="editor-status" role="status" aria-live="polite">Loaded current content file. Changes here do not publish automatically.</div>
+ <div class="editor-fields" id="editor-fields"></div>
+ <div class="editor-bottom"><div><strong>Ready to update the website?</strong><p>Download the updated data file and replace the repository's existing content.js. Keep a copy of the downloaded file for future edits.</p></div><button class="button primary" type="button" id="export-bottom">Download content.js</button></div>
+ <p class="fineprint">This editor does not require credentials or connect directly to GitHub. A browser draft is optional and local to this browser; it is not a published change. Hidden entries remain in public source if exported, so never put private information, keys or confidential employer material in content.</p>
+</section></main></body></html>
