@@ -19,10 +19,10 @@ window.PORTFOLIO_CONTENT = {
     "email": "raviteja@alum.iisc.ac.in",
     "linkedin": "https://www.linkedin.com/in/ravi-teja-b20bbb13a/",
     "github": "https://github.com/Raviteja-IISc",
+    "instagram": "",
     "engineeringYoutube": "https://www.youtube.com/@EDGEML-WITHRAVI",
     "yogaYoutube": "https://www.youtube.com/@KarishmaticZenYog",
-    "company": "https://raviteja-iisc.github.io/RS-POWER-SOLUTIONS.github.io/",
-    "instagram": ""
+    "company": "https://raviteja-iisc.github.io/RS-POWER-SOLUTIONS.github.io/"
   },
   "extraLinks": [],
   "credentials": [
@@ -57,22 +57,22 @@ window.PORTFOLIO_CONTENT = {
   },
   "homeFocus": [
     {
-      "category": "Engineering",
       "title": "Power electronics & AI",
+      "category": "Engineering",
       "description": "EV inverters, PCB design, embedded test automation and applied machine learning.",
       "link": "AIProjects.html",
       "linkLabel": "Engineering portfolio"
     },
     {
-      "category": "Writing",
       "title": "Books & stories",
+      "category": "Writing",
       "description": "Fiction and accessible perspectives on yoga philosophy for modern readers.",
       "link": "writing.html",
       "linkLabel": "Browse my books"
     },
     {
-      "category": "Yoga",
       "title": "Movement & mindfulness",
+      "category": "Yoga",
       "description": "Asana, breathwork, meditation and Patanjali’s Yoga Sutras.",
       "link": "Yoga.html",
       "linkLabel": "Explore yoga"
@@ -102,10 +102,10 @@ window.PORTFOLIO_CONTENT = {
       "image": ""
     },
     {
-      "title": "Power electronics fundamentals",
+      "title": "Design for Magnetics - Inductor Design",
       "category": "Engineering",
       "status": "Planned",
-      "description": "Converter topologies, analysis, device selection and simulation basics.",
+      "description": "Inductor design for power electronics converters using Python",
       "instructors": "",
       "details": "",
       "link": "",
@@ -159,10 +159,10 @@ window.PORTFOLIO_CONTENT = {
       "image": ""
     },
     {
-      "title": "Patanjali Yoga Sutras for Gen Z",
+      "title": "Yamas for Gen Z - Patanjali Yoga Sutras for Gen Z Part 1",
       "genre": "Nonfiction",
       "status": "In progress",
-      "description": "A modern introduction to yoga philosophy, connecting timeless ideas about attention, practice and the mind with everyday experience.",
+      "description": "A modern introduction to Yamas, connecting timeless ideas about attention, practice and the mind with everyday experience.",
       "author": "Ravi Teja",
       "tagline": "Ancient wisdom. Modern questions.",
       "link": "",
@@ -324,32 +324,32 @@ window.PORTFOLIO_CONTENT = {
   "experience": [
     {
       "company": "BorgWarner",
-      "location": "Singapore",
       "role": "Electronics Design Engineer II",
+      "location": "Singapore",
       "dates": "Jun 2023 – Present",
       "summary": "EV inverter hardware, PCB design support, EMC compliance, device characterization and STM32-based test automation.",
       "highlights": "EV dual inverter schematic and PCB layout support; current-source and gate-drive PCBs for power module tests.\nDouble-pulse, short-circuit, stall-motor, functional checkout and inverter benchmark testing; EMC work against CISPR 25 and ISO 11452.\nSTM32-based power module test automation; SiC and IGBT characterization and thermal resistance evaluation.\nSwitching simulation, DFSS, gate-driver tuning, flyback DFMEA and applied ML regression."
     },
     {
       "company": "Eaton",
-      "location": "Pune, India",
       "role": "Electrical Engineer",
+      "location": "Pune, India",
       "dates": "Jul 2022 – Jun 2023",
       "summary": "Protection hardware research, gate drivers, embedded control, power system optimization and fault detection.",
       "highlights": "MOV prognosis, health monitoring, arcless breaker concept, IGBT gate-driver circuits and TI C2000 embedded control.\nMicrogrid peak-shave optimization, EV load forecasting and motor fault detection research."
     },
     {
       "company": "Caterpillar",
-      "location": "Bengaluru, India",
       "role": "Research Intern",
+      "location": "Bengaluru, India",
       "dates": "Jun – Aug 2021",
       "summary": "Research internship in equivalent-circuit modelling for lithium-ion battery ageing.",
       "highlights": "MATLAB/Simulink equivalent circuit modelling for battery SOH and cycle-life estimation."
     },
     {
       "company": "ExxonMobil",
-      "location": "Bengaluru, India",
       "role": "Electrical Engineer",
+      "location": "Bengaluru, India",
       "dates": "Jun 2019 – Aug 2020",
       "summary": "Equipment reliability, obsolescence and power system studies.",
       "highlights": "Equipment obsolescence workflows, transformer and battery analysis, ETAP single-line diagrams, load flow and short-circuit studies."
