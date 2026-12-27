@@ -73,12 +73,18 @@ function renderCourses(){
  upcoming.length?section('In development','Upcoming courses.','Enrollment links will appear when the courses are published.',cards(upcoming,courseCard)):null,
  append(e('section','section compact'),wrap(append(e('div','contact-card'),h(3,'Explore free learning material'),p('Follow my engineering and yoga video channels.'),actions(btn('Engineering videos ↗',d.links.engineeringYoutube,'primary'),btn('Yoga videos ↗',d.links.yogaYoutube))))));
 }
+function workbookSection(x){
+ const printable=btn('Download printable PDF',x.workbookPdf);
+ if(printable&&M.safeLink(x.workbookPdf)&&!/^https:\/\//i.test(x.workbookPdf))printable.setAttribute('download','');
+ return append(e('section','section compact'),wrap(append(e('div','contact-card'),eyebrow('Free companion workbook'),h(2,x.workbookTitle||x.title+' — Companion workbook'),p(x.workbookDescription||'Explore the workbook and put the book into practice.'),x.author?e('p','course-meta',x.author):null,actions(btn('Open free workbook ↗',x.workbookLink,'primary'),printable))));
+}
 function renderBooks(){
  const list=visible(d.books),pub=list.filter(x=>x.status==='Published'),pending=list.filter(x=>x.status!=='Published');
  const draft=pending.find(x=>x.status==='In progress'),rest=pending.filter(x=>x!==draft);
  return frag(hero('Books & writing',d.pageCopy.booksTitle,d.pageCopy.booksDescription),
  section('Published books','My bookshelf.','',pub.length?append(e('div','book-grid'),pub.map(bookCard)):empty('No published book listings yet.'),'compact'),
  draft?append(e('section','section compact'),wrap(featuredBook(draft))):null,
+ list.filter(x=>M.safeLink(x.workbookLink)||M.safeLink(x.workbookPdf)).map(workbookSection),
  rest.length?section('Future themes','More writing in development.','',cards(rest,x=>card(x,{tag:x.genre+' · '+x.status,linkAllowed:false}))):null);
 }
 function renderEngineering(){

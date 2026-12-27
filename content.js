@@ -163,11 +163,15 @@ window.PORTFOLIO_CONTENT = {
       "genre": "Nonfiction",
       "status": "In progress",
       "description": "A modern introduction to Yamas, connecting timeless ideas about attention, practice and the mind with everyday experience.",
-      "author": "Ravi Teja",
+      "author": "Ravi Teja & Sapna Pandey",
       "tagline": "Ancient wisdom. Modern questions.",
       "link": "",
       "linkLabel": "View book",
-      "image": ""
+      "image": "",
+      "workbookTitle": "Yamas for Gen Z — Free Workbook",
+      "workbookDescription": "Practice the five Yamas with chapter reflection questions, five 21-day trackers, and space for personal insights. Track your progress privately on your device or download the printable 26-page workbook.",
+      "workbookLink": "yamas-workbook.html",
+      "workbookPdf": "Yamas_For_GenZ_Workbook.pdf"
     },
     {
       "title": "The art of pranayama",

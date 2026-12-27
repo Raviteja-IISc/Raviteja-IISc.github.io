@@ -13,7 +13,7 @@
   {key:'pageCopy',label:'Page headings',fields:[f('engineeringTitle','Engineering page heading'),f('engineeringDescription','Engineering page introduction','textarea'),f('booksTitle','Books page heading'),f('booksDescription','Books page introduction','textarea'),f('yogaTitle','Yoga page heading'),f('yogaDescription','Yoga page introduction','textarea'),f('coursesTitle','Courses page heading'),f('coursesDescription','Courses page introduction','textarea'),f('articlesTitle','Articles page heading'),f('articlesDescription','Articles page introduction','textarea')]},
   {key:'homeFocus',label:'Homepage focus cards',item:'card',fields:[title,category,description,link,linkLabel]},
   {key:'courses',label:'Courses',item:'course',fields:[title,category,status,description,f('instructors','Instructor names'),f('details','Course length / details'),link,linkLabel,image]},
-  {key:'books',label:'Books',item:'book',fields:[title,f('genre','Genre'),status,description,f('author','Author / credit'),f('tagline','Tagline'),link,linkLabel,image]},
+  {key:'books',label:'Books',item:'book',fields:[title,f('genre','Genre'),status,description,f('author','Author / credit'),f('tagline','Tagline'),link,linkLabel,image,f('workbookTitle','Companion workbook title'),f('workbookDescription','Workbook description','textarea'),f('workbookLink','Online workbook link','url'),f('workbookPdf','Printable workbook PDF link','url')]},
   {key:'projects',label:'Engineering projects',item:'project',fields:[title,category,f('filters','Filter categories (comma separated)'),description,link,linkLabel,image]},
   {key:'articles',label:'Articles & blogs',item:'article',fields:common},
   {key:'yogaResources',label:'Yoga resources',item:'resource',fields:common},
