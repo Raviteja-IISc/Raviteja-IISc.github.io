@@ -145,7 +145,11 @@ window.PORTFOLIO_CONTENT = {
       "tagline": "",
       "link": "https://www.amazon.in/dp/B0CGYZBNXS",
       "linkLabel": "View on Amazon",
-      "image": ""
+      "image": "",
+      "workbookTitle": "",
+      "workbookDescription": "",
+      "workbookLink": "",
+      "workbookPdf": ""
     },
     {
       "title": "Lost in the flakes",
@@ -156,18 +160,22 @@ window.PORTFOLIO_CONTENT = {
       "tagline": "",
       "link": "https://www.amazon.in/dp/B09JZ89SDS",
       "linkLabel": "View on Amazon",
-      "image": ""
+      "image": "",
+      "workbookTitle": "",
+      "workbookDescription": "",
+      "workbookLink": "",
+      "workbookPdf": ""
     },
     {
       "title": "Yamas for Gen Z - Patanjali Yoga Sutras for Gen Z Part 1",
       "genre": "Nonfiction",
-      "status": "In progress",
-      "description": "A modern introduction to Yamas, connecting timeless ideas about attention, practice and the mind with everyday experience.",
+      "status": "Published",
+      "description": "Your screen time is rising. Your attention span is shrinking. Everyone on Instagram seems to be doing better than you. You have big dreams, yet finding the focus to pursue them feels harder than ever.\n\nWhat if the solutions to these twenty-first-century challenges were discovered thousands of years ago?\n\nYamas for GenZ brings the timeless wisdom of the Patanjali Yoga Sutras into the world of social media, AI, career ambitions, modern relationships, and digital distractions.\n\nInspired by the teachings of Gurudev Sri Sri Ravi Shankar, authors Ravi and Sapna Pandey explore the five Yamas, the first limb of Ashtanga Yoga:\n\nAhimsa — Protect your peace without hurting yourself or others.\n\nSatya — Stay authentic in a world obsessed with appearances.\n\nAsteya — Break free from jealousy, comparison, and envy.\n\nAparigraha — Stop accumulating things, expectations, and emotional baggage.\n\nBrahmacharya — Master your senses, reclaim your focus, and channel your energy towards your purpose.\n\nThrough relatable stories, real-life situations, practical exercises, and reflection questions, this book makes ancient yogic philosophy accessible to the new generation.\n\nYou'll also get access to a free interactive companion workbook to practice the Yamas and track your personal growth.\n\nThis is not another book telling you to disconnect from the modern world. It is about learning how to thrive in it without losing yourself.\n\nModern Challenges. Ancient Solutions.\n\nBecause with a little awareness, life becomes a celebration!",
       "author": "Ravi Teja & Sapna Pandey",
       "tagline": "Ancient wisdom. Modern questions.",
-      "link": "",
+      "link": "https://www.amazon.in/dp/B0HRP3NQF7",
       "linkLabel": "View book",
-      "image": "",
+      "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71d6Qr-cqpL._SL1500_.jpg",
       "workbookTitle": "Yamas for Gen Z — Free Workbook",
       "workbookDescription": "Practice the five Yamas with chapter reflection questions, five 21-day trackers, and space for personal insights. Track your progress privately on your device or download the printable 26-page workbook.",
       "workbookLink": "yamas-workbook.html",
@@ -182,7 +190,11 @@ window.PORTFOLIO_CONTENT = {
       "tagline": "",
       "link": "",
       "linkLabel": "View book",
-      "image": ""
+      "image": "",
+      "workbookTitle": "",
+      "workbookDescription": "",
+      "workbookLink": "",
+      "workbookPdf": ""
     },
     {
       "title": "Meditation and modern life",
@@ -193,7 +205,11 @@ window.PORTFOLIO_CONTENT = {
       "tagline": "",
       "link": "",
       "linkLabel": "View book",
-      "image": ""
+      "image": "",
+      "workbookTitle": "",
+      "workbookDescription": "",
+      "workbookLink": "",
+      "workbookPdf": ""
     },
     {
       "title": "The next novel",
@@ -204,7 +220,11 @@ window.PORTFOLIO_CONTENT = {
       "tagline": "",
       "link": "",
       "linkLabel": "View book",
-      "image": ""
+      "image": "",
+      "workbookTitle": "",
+      "workbookDescription": "",
+      "workbookLink": "",
+      "workbookPdf": ""
     }
   ],
   "projects": [
